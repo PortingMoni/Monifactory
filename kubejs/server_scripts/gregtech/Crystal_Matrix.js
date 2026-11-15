@@ -134,7 +134,7 @@ ServerEvents.recipes(event => {
 
     // Old Electrode stuff which is kinda cool I think
     event.recipes.gtceu.forming_press("graphite_electrode")
-        .notConsumable("gtceu:rod_extruder_mold")
+        .notConsumable("gtceu:wire_extruder_mold")
         .itemInputs("2x gtceu:graphite_dust", "1x gtceu:small_cobalt_dust")
         .itemOutputs("kubejs:graphite_electrode")
         .duration(7 * 20)
