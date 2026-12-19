@@ -43,6 +43,11 @@ function replaceGTRecipeAmount(event, recipeType, idRegex, tagOrItem, toAlter, m
 }
 
 ServerEvents.recipes(event => {
+    // Change NAND Chips to be on the same Circuit Assembler tier as the rest of the Integrated theme
+    event.forEachRecipe({ output: "gtceu:nand_chip" }, recipe => {
+        recipe.set("tickInputs", null)
+        recipe.EUt(GTValues.VHA[GTValues.LV])
+    })
 
     // Make Integrated Circuits cheaper :3c
     // Integrated LV - Removes Diodes, increases ILC Chips required from 1 > 2
